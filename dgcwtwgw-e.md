@@ -23,4 +23,8 @@ Phần search.
 Delete customer thì nó lấy giờ hệ thống cập nhật vào delete_ymd của table MSTCUSTOMER.
 Điều kiện search:
 DELETE_YMD =null.
-Sơn hotboy: éo hiểu mày muốn làm gì cả?
+
+về login thì mi chỉ cần thêm .
+ví dụ: where username = ? and password = ? and delete_ymd is null;
+về search thì mi thêm vào query sau phần:
+Customer_id <>1 and delete_ymd is null

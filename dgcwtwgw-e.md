@@ -28,3 +28,4 @@ về login thì mi chỉ cần thêm .
 ví dụ: where username = ? and password = ? and delete_ymd is null;
 về search thì mi thêm vào query sau phần:
 Customer_id <>1 and delete_ymd is null
+lên trên này mà comment

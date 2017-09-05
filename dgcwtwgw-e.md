@@ -23,4 +23,4 @@ Phần search.
 Delete customer thì nó lấy giờ hệ thống cập nhật vào delete_ymd của table MSTCUSTOMER.
 Điều kiện search:
 DELETE_YMD =null.
-éo hiểu mày muốn làm gì cả?
+Sơn hotboy: éo hiểu mày muốn làm gì cả?
